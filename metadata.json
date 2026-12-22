@@ -1,0 +1,8 @@
+{
+  "name": "Remix: IDM - White Label  \" My Fab Life\"",
+  "description": "An AI-powered image editor that lets you transform your photos into scenes from a fabulous life. Use simple text prompts to add filters, change backgrounds, or even add new elements to your images using the power of Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
